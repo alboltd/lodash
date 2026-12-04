@@ -26,7 +26,7 @@
     "requirejs": "2.3.8",
     "sauce-tunnel": "^2.5.0",
     "uglify-js": "2.7.5",
-    "webpack": "^1.14.0"
+    "webpack": "2.7.0"
   },
   "engines": {
     "node": "\u003e=4.0.0"
@@ -60,6 +60,9 @@
     "json5@\u003e=1 \u003c2": "1.0.2",
     "json5@\u003e=2 \u003c3": "2.2.3",
     "jsonpointer": "5.0.1",
+    "loader-utils@\u003c1": "1.4.2",
+    "loader-utils@\u003e=1 \u003c2": "1.4.2",
+    "loader-utils@\u003e=2 \u003c3": "2.0.4",
     "minimatch@\u003e=10 \u003c11": "10.2.6",
     "minimatch@\u003e=3 \u003c4": "3.1.5",
     "minimatch@\u003e=4 \u003c5": "4.2.6",
